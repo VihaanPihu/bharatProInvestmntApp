@@ -892,8 +892,8 @@ elif tab == "🔍 Stock P-Value Screener":
                             else "color:#ffa726;font-weight:700" if val<0.05 else "")
 
                 styled = (df_d.style
-                          .applymap(cs, subset=["Strength"])
-                          .applymap(cp, subset=["P-Value"])
+                          .map(cs, subset=["Strength"])
+                          .map(cp, subset=["P-Value"])
                           .format({"Close ₹":"₹{:.2f}","Dist 200DMA%":"{:.2f}%",
                                    "20D Mean Ret%":"{:.3f}%",
                                    "P-Value":"{:.4f}","T-Stat":"{:.3f}"}))
